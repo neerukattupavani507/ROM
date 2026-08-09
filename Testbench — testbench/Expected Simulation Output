@@ -1,0 +1,16 @@
+Address = 0 | Data = 10
+Address = 1 | Data = 20
+Address = 2 | Data = 30
+Address = 3 | Data = 40
+Address = 4 | Data = 50
+Address = 5 | Data = 60
+Address = 6 | Data = 70
+Address = 7 | Data = 80
+Address = 8 | Data = 90
+Address = 9 | Data = A0
+Address = A | Data = B0
+Address = B | Data = C0
+Address = C | Data = D0
+Address = D | Data = E0
+Address = E | Data = F0
+Address = F | Data = FF
